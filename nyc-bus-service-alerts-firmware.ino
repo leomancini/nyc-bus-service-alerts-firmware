@@ -5,6 +5,12 @@
 #include <hd44780.h>                      
 #include <hd44780ioClass/hd44780_I2Cexp.h>
 
+// ==== LCD WIRING to ESP8266 via I2C ====
+// LCD VCC → 3V3
+// LCD GND → GND
+// LCD SDA → D2
+// LCD SCL → D1
+
 const char* ssid = "";
 const char* password = "";
 const char* baseURL = "http://nyc-bus-service-alerts-api.noshado.ws/summaries";
